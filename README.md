@@ -1,8 +1,10 @@
 # Helper
 
+Offline-first SNAP and energy-assistance guide for adults 60 and older: find official state application pages, print a papers checklist, and keep interview dates locally with no account or server. **[Open Helper](https://dbaney.com/helper/)**
+
 ![Helper checklist for official SNAP pages and interview papers](public/og.jpg)
 
-Live site: https://baney75.github.io/helper/
+Live site: https://dbaney.com/helper/ (GitHub Pages mirror: https://baney75.github.io/helper/)
 
 Built with TypeScript and Vite.
 
