@@ -1,12 +1,15 @@
 # Helper
 
-Offline-first SNAP and energy-assistance guide for adults 60 and older: find official state application pages, print a papers checklist, and keep interview dates locally with no account or server. **[Open Helper](https://dbaney.com/helper/)**
+USDA data shows only 55% of eligible adults 60 and older participate in SNAP compared with 88% overall, often stalled by fragmented state portals, unclear paperwork lists, and missed interview dates. Helper is an offline-first guide that routes older adults straight to official state SNAP and energy-assistance pages, generates a printable papers checklist, and saves appointment dates locally with zero accounts or servers.
+
+| | |
+| --- | --- |
+| **Live app** | **[dbaney.com/helper](https://dbaney.com/helper/)** · [GitHub Pages mirror](https://baney75.github.io/helper/) |
+| **Architecture** | TypeScript + Vite PWA (`vite-plugin-pwa`) covering all **51 US jurisdictions** (50 states + DC) with audited official SNAP/LIHEAP links and FNS FY2026/FY2027 income tables stored client-side only |
+| **Verification** | **33 Vitest unit tests** (`npm test`) + weekly GitHub Actions expiry guard (`.github/workflows/table-expiry.yml`) ensuring income tables never silently go stale |
+| **Quick start** | `npm install && npm test && npm run dev` |
 
 ![Helper checklist for official SNAP pages and interview papers](public/og.jpg)
-
-Live site: https://dbaney.com/helper/ (GitHub Pages mirror: https://baney75.github.io/helper/)
-
-Built with TypeScript and Vite.
 
 Helper helps someone 60 or older find an official state SNAP page, prepare a papers list, and keep an interview or recertification date. It has no account and does not send answers to a server.
 
